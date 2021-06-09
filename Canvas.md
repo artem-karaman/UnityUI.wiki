@@ -1,12 +1,6 @@
-Canvas
+## Canvas
 
-## Оглавление
-<details>
-  
-1. [Что такое, зачем нужен?](#what_why?)
-
-</details>
-<a name="what_why"></a>Что такое, зачем нужен?
+# Что такое, зачем нужен?
 
 ссылка на оф документацию: 
 * https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/class-Canvas.html
@@ -14,3 +8,16 @@ Canvas
 
 как понял из документации:
 
+Canvas - дочерний объект на котором размещаются UI компоненты и отрисовываются. Нужен для отрисовки UI компонентов, без него они не будут видны через Unity камеру.
+
+# Render mode
+
+<a name="render_mode"></a>режим отрисовки - как будет отрисовывается, либо это экран, либо объект в 3д мире.
+
+Имеет опции:
+
+Screen Space - Overlay
+Screen Space - Camera
+World Space
+
+Screen Space - Overlay - 
