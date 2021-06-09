@@ -14,26 +14,3 @@ Canvas
 
 как понял из документации:
 
-[Go to Delete](#delete_lines)
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-f
-
-# delete_lines
-
-code here, will be pointed here
-
-# Что такое, зачем нужен?
