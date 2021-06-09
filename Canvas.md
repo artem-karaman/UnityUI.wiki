@@ -12,12 +12,40 @@ Canvas - дочерний объект на котором размещаютс�
 
 # Render mode
 
-<a name="render_mode"></a>режим отрисовки - как будет отрисовывается, либо это экран, либо объект в 3д мире.
+режим отрисовки - как будет отрисовывается, либо это экран, либо объект в 3д мире.
 
 Имеет опции:
 
-Screen Space - Overlay
-Screen Space - Camera
-World Space
+* Screen Space - Overlay
+
+* Screen Space - Camera
+
+* World Space
 
 Screen Space - Overlay - 
+
+//TODO
+
+# Pixel Perfect - как работает свойство
+//TODO
+
+# Order Layer - как работает свойство
+//TODO
+
+# Camera - как работает свойство
+//TODO
+
+# Additional shader channels
+//TODO
+
+# Canvas Scaler - какие есть режимы, как настраиваются
+//TODO
+
+# GraphicRaycaster - что такое, как работает, какие есть настройки
+//TODO
+
+# В каком порядке и как отрисовываются элементы (подготавливаются меши для системы рендеринга CanvasRebuild)
+//TODO
+
+# CanvasUpdateRegistry - что такое, как работает
+//TODO
