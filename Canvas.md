@@ -15,34 +15,22 @@ Canvas
 как понял из документации:
 
 [Go to Delete](#delete_lines)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
+f
 
 # delete_lines
 
