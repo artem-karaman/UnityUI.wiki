@@ -42,7 +42,7 @@ https://docs.unity3d.com/ScriptReference/Canvas-pixelPerfect.html</br></br>
 </br>
 
 # Order in Layer - как работает свойство
-
+</br>
 
 
 
@@ -53,10 +53,15 @@ https://docs.unity3d.com/ScriptReference/Canvas-pixelPerfect.html</br></br>
 //TODO
 
 # Additional shader channels
-//TODO
+https://docs.unity3d.com/ScriptReference/Canvas-additionalShaderChannels.html
+</br>
+Свойсто объекта Canvas которое можно задать для создания общего меша канваса.
+
+Канвас всегда добавляет позицию, цвет и uv0 каналы шейдеров когда создает картинку для режима Screen Space Overlay и всегда добавляет Normal и Tangent каналы шейдеров для ScreenSpace.Camera и World space
+</br>
 
 # Canvas Scaler - какие есть режимы, как настраиваются
-//TODO
+
 
 # GraphicRaycaster - что такое, как работает, какие есть настройки
 //TODO
