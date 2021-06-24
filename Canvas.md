@@ -78,6 +78,13 @@ https://docs.unity3d.com/ScriptReference/Canvas-additionalShaderChannels.html
     * Reference Pixels Per Unit - если спрайт имеет свойство Pixel Per Unit тогда один пиксель спрайта будет покрывать один юнит в Ui.
     </br></br>
 * Constant Physical size - делает элементы того же размера в зависимости от размера экрана и разрешения.
+    * Physical Unit - физический размер для установки позиции и размера.
+    * Fallback Screen DPI - используется этот размер dpi если не известен dpi экрана.
+    * Default Sprite DPI - количество пикселей на дюйм для спрайтов которые имеют "Pixel per Unit" свойство которое совпадает с "Reference Per Unit" свойством.
+
+* Настройки для World space canvas - показывается когда компонент Canvas установле в World space:
+    * Dynamic Pixel Per Unit - количество пикселей в одном юните для динамически создаваемых растровых изображений в UI, таких как текст.
+     * Reference Pixels Per Unit - если спрайт имеет свойство Pixel Per Unit тогда один пиксель спрайта будет покрывать один юнит в Ui. Если "Reference pixel per unit" установлен в 1, тогда "Pixel per unit" настройка в спрайте будет использоваться как есть.
 
 
 # GraphicRaycaster - что такое, как работает, какие есть настройки
