@@ -44,8 +44,6 @@ https://docs.unity3d.com/ScriptReference/Canvas-pixelPerfect.html</br></br>
 # Order in Layer - как работает свойство
 </br>
 
-
-
 # Sorting Layer - как работает свойство
 //TODO
 
@@ -100,9 +98,7 @@ GraphicRaycaster может быть сконфигурирован так чт�
     * Blocked Objects - тип объектов которые блокирует графические лучи
     * Blocking Mask - тип объектов которые блокируют графические лучи
 
-
 # В каком порядке и как отрисовываются элементы (подготавливаются меши для системы рендеринга CanvasRebuild)
-//TODO
+
 
 # CanvasUpdateRegistry - что такое, как работает
-//TODO
