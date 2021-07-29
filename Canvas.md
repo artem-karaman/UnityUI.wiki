@@ -42,7 +42,9 @@ https://docs.unity3d.com/ScriptReference/Canvas-pixelPerfect.html</br></br>
 </br>
 
 # Sorting Layer - как работает свойство
-//TODO
+https://docs.unity3d.com/ScriptReference/SortingLayer.html
+
+SortingLayer позволяет легко установить порядок рендеринга нескольких спрайтов. Всегда существует SortingLayer по умолчанию с именем «Default», в который изначально добавляются все спрайты. Добавление большего количества SortingLayers позволит легко контролировать порядок рендеринга групп спрайтов. Слои можно упорядочить до или после слоя по умолчанию.
 
 # Camera - как работает свойство
 //TODO
