@@ -47,7 +47,8 @@ https://docs.unity3d.com/ScriptReference/SortingLayer.html
 SortingLayer позволяет легко установить порядок рендеринга нескольких спрайтов. Всегда существует SortingLayer по умолчанию с именем «Default», в который изначально добавляются все спрайты. Добавление большего количества SortingLayers позволит легко контролировать порядок рендеринга групп спрайтов. Слои можно упорядочить до или после слоя по умолчанию.
 
 # Camera - как работает свойство
-//TODO
+Если стоит Screen Space - Camera - то устанавливается та камера, которая будет отрисовывать контент.
+Если стоит World Space - то устанавливается та камера, которая будет отлавливать события нажатия на кнопки.
 
 # Additional shader channels
 https://docs.unity3d.com/ScriptReference/Canvas-additionalShaderChannels.html
