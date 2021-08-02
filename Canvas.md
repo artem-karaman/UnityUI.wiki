@@ -99,6 +99,21 @@ GraphicRaycaster может быть сконфигурирован так чт�
     * Blocking Mask - тип объектов которые блокируют графические лучи
 
 # В каком порядке и как отрисовываются элементы (подготавливаются меши для системы рендеринга CanvasRebuild)
+https://learn.unity.com/tutorial/optimizing-unity-ui#5c7f8528edbc2a002053b5a0
 
+Rebuild процесс - это процесс в котором разметка (layout) и сетка (meshes) Unity UI графических компонентов пересчитывается.
+Операция выполняется внутри класса CanvasUpdateRegistry. Метод PerformUpdate вызывается всегда когда компонент Canvas вызывает событие WillRenderCanvases и вызывается этот метод один раз за кадр.
+
+PerformUpdate проходит за 3 шага:<br/>
+* Layout помеченный как dirty запрашивает перестроение разметки через метод ICanvasElement.Rebuild <br/>
+  За три шага:
+    * PreLayout
+    * Layout
+    * PostLayout
+* Все компоненты, которые должны как то обрезаться (например наложенной на них компонентом маской) запрашивают обрезать все невидимые части компонента. Это делается через метод ClippingRegistry.Cull.
+* Graphic компоненты помеченные как dirty запрашивают перестроение их графических элементов.
+  За два шага: <br/>
+    * PreRenderer
+    * LatePreRenderer
 
 # CanvasUpdateRegistry - что такое, как работает
