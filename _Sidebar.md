@@ -10,3 +10,4 @@
      * [В каком порядке и как отрисовываются элементы (подготавливаются меши для системы рендеринга CanvasRebuild)](#В-каком-порядке-и-как-отрисовываются-элементы-подготавливаются-меши-для-системы-рендеринга-canvasrebuild)
      * [CanvasUpdateRegistry - что такое, как работает](#canvasupdateregistry---что-такое-как-работает)
 * [Event system](https://github.com/namarakM/UnityUI/wiki/EventSystem#event-system)
+* [Sprite and textures](https://github.com/namarakM/UnityUI/wiki/SpriteAndTextures#sprite-and-textures)
