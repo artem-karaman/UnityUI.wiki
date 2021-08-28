@@ -10,13 +10,13 @@
 
 свойства
 
-- Sprite
-- Color
-- Flip 
-- Material
+- Sprite - сюда помещается спрайт, который будет отрисовываться.
+- Color - сюда устанавливается цвет, который подсветит или полностью закрасит спрайт.
+- Flip - отразит спрайт по нужной оси. Эти настройки не затрагивают настройки Transform этого GameObject а
+- Material - устанавливается материал используемый для отрисовки спрайта
 - Draw Mode
-    - Simple  
-    - Sliced
+    - Simple - масштаб картинки меняется с ее растягиванием. По умолчанию стоит оно.
+    - Sliced - выбирать этот режим можно когда спрайт используется как 9-sliced
     - Tiled
         - Contious
         - Adaptive
@@ -27,6 +27,7 @@
     - None
     - Visible inside Mask
     - Visible Outside Mask
+- Sprite Sort Point
 
 для более подробного описания </br>
 [Unity Manual - Sprite Renderer](https://docs.unity3d.com/2021.2/Documentation/Manual/class-SpriteRenderer.html)
