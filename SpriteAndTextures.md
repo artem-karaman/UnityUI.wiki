@@ -18,9 +18,9 @@
     - Simple  
     - Sliced
     - Tiled
-    - Contious
-    - Adaptive
-    - Stretch value
+        - Contious
+        - Adaptive
+        - Stretch value
 - Sorting layer
 - Order in layer
 - Mask Interaction
