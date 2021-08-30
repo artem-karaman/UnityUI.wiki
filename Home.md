@@ -1,5 +1,6 @@
 Welcome to the UnityUI wiki!
 
+# Unity UI
 * [Canvas](https://github.com/namarakM/UnityUI/wiki/Canvas#canvas)
     * [Canvas-Render_Mode](#render-mode)
     * [Canvas-Pixel Perfect](#pixel-perfect---%D1%81%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-canvas)
@@ -12,3 +13,5 @@ Welcome to the UnityUI wiki!
      * [CanvasUpdateRegistry - что такое, как работает](#canvasupdateregistry---что-такое-как-работает)
 * [Event system](https://github.com/namarakM/UnityUI/wiki/EventSystem#event-system)
 * [Sprite and textures](https://github.com/namarakM/UnityUI/wiki/SpriteAndTextures#sprite-and-textures)
+     * [Sprites](#sprites)
+     * [Textures](#textures)
