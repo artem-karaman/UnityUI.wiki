@@ -32,6 +32,20 @@
 для более подробного описания </br>
 [Unity Manual - Sprite Renderer](https://docs.unity3d.com/2021.2/Documentation/Manual/class-SpriteRenderer.html)
 
+## Sprite Creator
+
+Тулза в Unity позволяющая создавать плейсхолдеры, которые затем можно заменить на настоящие картинки.
+
+для более подробного описания 
+
+[Unity Manual - Sprite Creator](https://docs.unity3d.com/2021.2/Documentation/Manual/SpriteCreator.html)
+
+## Sprite Editor
+
+Этот инструмент используется для разделения спрайта в котором собран набор картинок, к примеру для анимации
+
+[[https://github.com/artem-karaman/UnityUI/blob/master/documentation/sprite_editor.png|alt=sprite_editor]]
+
 # Textures
 
 [Unity manual about textures](https://docs.unity3d.com/Manual/Textures.html)
