@@ -52,6 +52,9 @@
 
 Задание рамки доступно только для ui компонентов в 2d.
 
+Так же есть возможность автоматически поделить на картинки инструментом Automatic Slicing, Grid by cell size, Grid by cell count.
+Примеры как это выглядит смотри в разделе Sprite на [странице примеров](https://artem-karaman.github.io/UnityUI/)
+
 более подробно <br/>
 [Unity Manual - Sprite Editor](https://docs.unity3d.com/2021.2/Documentation/Manual/SpriteEditor.html)
 
