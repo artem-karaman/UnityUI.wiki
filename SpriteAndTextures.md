@@ -46,6 +46,15 @@
 
 [[https://github.com/artem-karaman/UnityUI/blob/master/documentation/sprite_editor.png|alt=sprite_editor]]
 
+самый простой способо использовать Sprite Editor - это выделить нужный спрайт в ручную, и при выделении этой области будет появлять меню в котором можно задать параметры выделения.
+
+[[https://github.com/artem-karaman/UnityUI/blob/master/documentation/sprite_editor_single_sprite_setings.png|alt=sprite_editor_sprite_setting]]
+
+Задание рамки доступно только для ui компонентов в 2d.
+
+более подробно <br/>
+[Unity Manual - Sprite Editor](https://docs.unity3d.com/2021.2/Documentation/Manual/SpriteEditor.html)
+
 # Textures
 
 [Unity manual about textures](https://docs.unity3d.com/Manual/Textures.html)
