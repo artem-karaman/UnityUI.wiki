@@ -59,6 +59,16 @@
 В Sprite Editor есть возможность задавать различные многоугольники и по ним будет обрезан спрайт.
 пример - в разделе Sprite на [странице примеров](https://artem-karaman.github.io/UnityUI/)
 
+## 9 slicing sprite
+Это 2d техника которая позволяет переиспользовать картинку на различные размеры без подготовки картинок под каждый размер. просто картинка делиться на 9 частей и когда растягивается картинка то различные части растягиваются (повторяются) для сохранения пропорций спрайта. Это полезно когда создаются к примеру стены или пол 2d окружения.
+
+[9-slicing sprite - unity manual](https://docs.unity3d.com/2021.2/Documentation/Manual/9SliceSprites.html)
+
+## Sprite atlas
+Это ассет который может содеражать несколько текстур в одной комбинированной текстуре. Unity прогружает этот спрайт за один вызов, а не один вызов отрисовки на одну картинку, и при большом количестве картинок идет выигрыш по производительности. 
+
+[Sprite Atlas - unity manual](https://docs.unity3d.com/2021.2/Documentation/Manual/class-SpriteAtlas.html)
+
 более подробно <br/>
 [Unity Manual - Sprite Editor](https://docs.unity3d.com/2021.2/Documentation/Manual/SpriteEditor.html)
 
