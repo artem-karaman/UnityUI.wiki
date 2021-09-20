@@ -23,4 +23,18 @@
 
 Примеры Layout контроллеров: Layout Groups, Content Size Fitter, Aspect Ration Fitter
 
+# Интерфейсы лейаутов
+* _**ILayoutElement**_ - если элемент должен работать с Aвто лейаутом
+* _**ILayoutGroup**_ - если компонент должен управлять Rect Transform om вложенных в него компонентов (childrens)
+* **_ILayoutSelfController_** - если компоенеты должен управлять своим Rect Transorm ом
+
+
+# Для того чтоб тригернуть что лейаут нужно пересобрать можно вызвать код:
+
+``` c#
+LayoutRebuilder.MarkLayoutForRebuild (transform as RectTransform);
+```
+
+
+
 
