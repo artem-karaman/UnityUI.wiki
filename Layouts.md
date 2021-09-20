@@ -1,6 +1,9 @@
+# Basic layout
 * [Basic layout - Unity manual](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/UIBasicLayout.html) 
 </br>
 Тут рассказываются о том, как вообще работает RectTransform, RectTool, Pivot, Anchors
+
+# Auto Layout
 
 * [AutoLayout - Unity manual](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/UIAutoLayout.html)
 </br>
@@ -23,13 +26,13 @@
 
 Примеры Layout контроллеров: Layout Groups, Content Size Fitter, Aspect Ration Fitter
 
-# Интерфейсы лейаутов
+ **Интерфейсы лейаутов**
 * _**ILayoutElement**_ - если элемент должен работать с Aвто лейаутом
 * _**ILayoutGroup**_ - если компонент должен управлять Rect Transform om вложенных в него компонентов (childrens)
 * **_ILayoutSelfController_** - если компоенеты должен управлять своим Rect Transorm ом
 
 
-# Для того чтоб тригернуть что лейаут нужно пересобрать можно вызвать код:
+ _Для того чтоб тригернуть что лейаут нужно пересобрать можно вызвать код:_
 
 ``` c#
 LayoutRebuilder.MarkLayoutForRebuild (transform as RectTransform);
