@@ -15,3 +15,4 @@ Welcome to the UnityUI wiki!
 * [Sprite and textures](https://github.com/namarakM/UnityUI/wiki/SpriteAndTextures#sprite-and-textures)
      * [Sprites](#sprites)
      * [Textures](#textures)
+* [Optimizing Unity UI](https://github.com/artem-karaman/UnityUI/wiki/Optimizing-Unity-UI)
